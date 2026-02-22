@@ -30,13 +30,13 @@
   },
   "devDependencies": {
     "dbgate-plugin-tools": "^1.0.7",
-    "webpack": "^5.91.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^5.1.4"
   },
   "dependencies": {
     "dbgate-query-splitter": "^4.11.3",
     "dbgate-tools": "^6.0.0-alpha.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "async": "^3.2.3",
     "ioredis": "^5.4.1",
     "node-redis-dump2": "^0.5.0"
