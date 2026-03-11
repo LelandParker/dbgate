@@ -4,7 +4,7 @@
   "main": "index.js",
   "license": "GPL",
   "devDependencies": {
-    "axios": "^1.7.9",
+    "axios": "^1.13.5",
     "cross-env": "^7.0.3",
     "cypress": "^13.16.1",
     "cypress-real-events": "^1.13.0",
