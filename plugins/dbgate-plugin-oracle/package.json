@@ -37,7 +37,7 @@
   "dependencies": {
     "dbgate-query-splitter": "^4.11.3",
     "dbgate-tools": "^6.0.0-alpha.1",
-    "lodash": "^4.17.21"
+    "lodash": "^4.18.1"
   },
   "optionalDependencies": {
     "oracledb": "^6.6.0"
