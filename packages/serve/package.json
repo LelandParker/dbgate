@@ -30,7 +30,7 @@
     "dbgate-plugin-redis": "^6.0.0-alpha.1",
     "dbgate-plugin-sqlite": "^6.0.0-alpha.1",
     "dbgate-plugin-xml": "^6.0.0-alpha.1",
-    "dbgate-web": "^6.0.0-alpha.1",
+    "dbgate-web": "^7.1.9",
     "dotenv": "^16.0.0"
   }
 }
