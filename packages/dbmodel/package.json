@@ -39,7 +39,7 @@
     "dbgate-plugin-postgres": "^6.0.0-alpha.1",
     "dbgate-plugin-xml": "^6.0.0-alpha.1",
     "dbgate-plugin-oracle": "^6.0.0-alpha.1",
-    "dbgate-web": "^6.0.0-alpha.1",
+    "dbgate-web": "^7.1.10",
     "dotenv": "^16.0.0",
     "pinomin": "^1.0.4"
   }
